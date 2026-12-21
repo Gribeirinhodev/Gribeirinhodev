@@ -8,10 +8,19 @@
 
 <br/>
 
+<a href="https://gribeirinhodev.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Ver%20o%20site-3461FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" /></a>
 <a href="https://www.linkedin.com/in/gustavo-ribeiro-dev"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:gudiamante595@gmail.com"><img src="https://img.shields.io/badge/E--mail-Falar%20comigo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 <img src="https://img.shields.io/badge/Dispon%C3%ADvel-100%25%20remoto-16A34A?style=for-the-badge" alt="Disponível para trabalho 100% remoto" />
 <img src="https://img.shields.io/badge/Bras%C3%ADlia-DF%20%C2%B7%20Brasil-1E3A8A?style=for-the-badge" alt="Brasília, DF, Brasil" />
+
+<br/><br/>
+
+<a href="https://gribeirinhodev.github.io"><img src="https://gribeirinhodev.github.io/img/og.jpg" width="640" alt="Portfólio de Gustavo Ribeiro: clique para abrir" /></a>
+
+### 🌐 [gribeirinhodev.github.io](https://gribeirinhodev.github.io)
+
+**Meu portfólio:** telas e estudos de caso do BC Service, Painel Financeiro, CRM Comercial e FlightLogg.
 
 </div>
 
@@ -172,15 +181,17 @@ flowchart TD
 
 ## 💼 Projetos em destaque
 
+> 🌐 **Veja as telas e os estudos de caso no [portfólio](https://gribeirinhodev.github.io):** [BC Service](https://gribeirinhodev.github.io/#bservice), [Painel Financeiro](https://gribeirinhodev.github.io/#financeiro), [CRM Comercial](https://gribeirinhodev.github.io/#crm) e [FlightLogg](https://gribeirinhodev.github.io/#flightlogg).
+>
 > 🔒 Os repositórios são privados (código de empresa e de clientes). Mostro o código em entrevista.
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| 💬 **BC Service** | Atendimento via WhatsApp com inbox em tempo real e 1.825 testes · *em produção* | Rails 8, PostgreSQL, S3 |
+| 💬 **[BC Service](https://gribeirinhodev.github.io/#bservice)** | Atendimento via WhatsApp com inbox em tempo real e 1.825 testes · *em produção* | Rails 8, PostgreSQL, S3 |
 | 🤖 **Secretário Digital** | Assistente de IA no WhatsApp com RAG · *em produção* | Claude, Groq Whisper, Node.js |
 | 🗓️ **Kayro** | SaaS de secretária de IA multi-tenant · *em produção* | Node.js, Fastify, Supabase |
 | 🏥 **Med+ DP** | Departamento Pessoal com agente de IA · *em produção* | Next.js, Firebase, Kimi |
-| 🛩️ **FlightLogg** | Gestão de aeronaves com app Android | Rails 8.1, Kotlin, PostgreSQL |
+| 🛩️ **[FlightLogg](https://gribeirinhodev.github.io/#flightlogg)** | Gestão de aeronaves com app Android | Rails 8.1, Kotlin, PostgreSQL |
 | 📚 **Octo** | App de estudos com API própria | React Native, Fastify, Cloud Run |
 | 💰 **Kayro Finanças** | Controle financeiro a dois · *em produção* | Next.js, Firebase, Vercel |
 | ⛪ **AD Novo Tempo** | Site e app web de igreja (extensão) | Next.js, Firestore |
@@ -209,6 +220,7 @@ Painel Financeiro · Precificador · Dashboard de Débitos Veiculares · Control
 
 <div align="center">
 
+<a href="https://gribeirinhodev.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Ver%20o%20site-3461FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" /></a>
 <a href="https://www.linkedin.com/in/gustavo-ribeiro-dev"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:gudiamante595@gmail.com"><img src="https://img.shields.io/badge/E--mail-Falar%20comigo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 
