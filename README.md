@@ -23,7 +23,7 @@
 
 </div>
 
-> 🇺🇸 Full Stack Developer building AI agents (LLMs, RAG, fine-tuning), WhatsApp Cloud API integrations and secure REST APIs with TypeScript, Next.js, Ruby on Rails and Node.js. **Open to remote roles.**
+> 🇺🇸 Full Stack Developer building AI agents (LLMs, RAG, fine-tuning), WhatsApp Cloud API integrations and secure REST APIs with TypeScript, Next.js, Ruby on Rails and Node.js.
 
 ## 🚀 Sobre mim
 
@@ -31,7 +31,7 @@
 - 💼 Full Stack na **Baratão Combustíveis**, com **20+ sistemas em produção**, do requisito ao deploy
 - 🤖 **Agentes de IA** com *tool use*, **RAG** e **fine-tuning**
 - 💬 Plataforma própria integrada à **WhatsApp Cloud API** que substituiu uma ferramenta paga
-- 🔐 Segurança como requisito · ☁️ AWS em produção · 🌎 **Disponível para vagas 100% remotas**
+- 🔐 Segurança como requisito · ☁️ AWS em produção
 
 ## 📊 Em números
 
