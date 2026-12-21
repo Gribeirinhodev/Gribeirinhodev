@@ -226,7 +226,7 @@ Painel Financeiro · Precificador · Dashboard de Débitos Veiculares · Control
 
 ## 🎓 Formação
 
-- **Análise e Desenvolvimento de Sistemas** · UniProcessus · dezembro de 2026
+- **Análise e Desenvolvimento de Sistemas** · UniProcessus · concluído em dezembro de 2026
 - **Ensino Médio e Técnico em Design Gráfico** · Colégio Militar Tiradentes · 2023
 
 ## 📫 Contato
