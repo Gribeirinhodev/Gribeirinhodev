@@ -15,31 +15,27 @@
 
 </div>
 
-> 🇺🇸 **In English:** Full Stack Developer (Systems Analysis and Development, graduated Dec/2026) building production systems with TypeScript, Next.js, React, Ruby on Rails, Node.js and .NET. I build AI agents with LLMs (Claude, GPT, Kimi) using tool use, RAG and fine-tuning, WhatsApp Cloud API integrations and secure REST APIs, with a strong focus on application security, automated testing and AWS. **Open to remote positions.**
-
----
+> 🇺🇸 Full Stack Developer building AI agents (LLMs, RAG, fine-tuning), WhatsApp Cloud API integrations and secure REST APIs with TypeScript, Next.js, Ruby on Rails and Node.js. **Open to remote roles.**
 
 ## 🚀 Sobre mim
 
-- 🎓 **Tecnólogo em Análise e Desenvolvimento de Sistemas** pela UniProcessus, formado em **dezembro de 2026**.
-- 💼 **Desenvolvedor Full Stack na Baratão Combustíveis**, responsável do requisito ao deploy por **mais de 20 sistemas, apps e sites em produção**, usados todo dia nas áreas financeira, comercial, de precificação, marketing e atendimento.
-- 🤖 Construo **agentes de IA com LLMs** usando *tool use*, **RAG**, **fine-tuning** e leitura de áudio, imagem e PDF, sempre com confirmação humana antes de ações sensíveis.
-- 💬 Criei uma **plataforma própria de atendimento integrada à WhatsApp Cloud API da Meta**, que substituiu uma ferramenta paga na empresa.
-- 🔐 Trato **segurança como requisito de projeto**: modelo de ameaças, 2FA, HMAC, CSP, isolamento *multi-tenant* provado por teste e LGPD.
-- ☁️ Uso **AWS em produção**: Amazon S3 com URL assinada e funções serverless em AWS Lambda, com região escolhida por medição de latência.
-- 🌎 **Disponível para trabalho 100% remoto.**
+- 🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas pela UniProcessus, formado em **dezembro de 2026**
+- 💼 Full Stack na **Baratão Combustíveis**, com **20+ sistemas em produção**, do requisito ao deploy
+- 🤖 **Agentes de IA** com *tool use*, **RAG** e **fine-tuning**
+- 💬 Plataforma própria integrada à **WhatsApp Cloud API** que substituiu uma ferramenta paga
+- 🔐 Segurança como requisito · ☁️ AWS em produção · 🌎 **Disponível para vagas 100% remotas**
 
 ## 📊 Em números
 
 <div align="center">
 
-| 🏗️ **20+** | 🧪 **1.825** | 🛩️ **1.500+** | 📱 **1.700+** | 🏦 **7 + 7** | 🗺️ **5.570** |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| sistemas, apps e sites em produção | testes automatizados no BC Service, com Brakeman zero | testes automatizados no FlightLogg | testes entre a API e o app do Octo | bancos e adquirentes lidos pelo painel financeiro | municípios do IBGE na base do CRM comercial |
+| 🏗️ **20+** | 🧪 **1.825** | 🛩️ **1.500+** | 📱 **1.700+** |
+|:---:|:---:|:---:|:---:|
+| sistemas em produção | testes no BC Service | testes no FlightLogg | testes no Octo |
 
 </div>
 
-## 🛠️ Stacks e ferramentas
+## 🛠️ Stacks
 
 **Linguagens**
 
@@ -152,7 +148,7 @@
 ![Resend](https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white)
 ![Apify](https://img.shields.io/badge/Apify-97D700?style=for-the-badge)
 
-## 🤖 IA aplicada: como eu construo
+## 🤖 IA aplicada
 
 ```mermaid
 flowchart TD
@@ -170,107 +166,48 @@ flowchart TD
     H --> A
 ```
 
-- **Agentes com *tool use* em produção:** secretária de IA multi-tenant, assistente no WhatsApp, agente de Departamento Pessoal e IA de análise de anúncios. Cada um tem ferramentas tipadas, validação estrita dos argumentos antes de executar e a regra de perguntar em vez de inventar.
-- **RAG com base de conhecimento:** materiais (textos, sites e arquivos) quebrados em trechos e indexados; a cada mensagem o sistema recupera os trechos mais relevantes e o modelo só afirma o que está neles. Quando a resposta não está na base, ele responde com a frase padrão e passa para um humano.
-- **RAG sobre dados estruturados:** o modelo busca os números em ferramentas de consulta validadas no servidor (Firestore e APIs da Meta, Google e TikTok). Uma trava devolve ao modelo qualquer resposta com número que não veio de consulta, e a resposta mostra as bases usadas e a data de atualização.
-- **RAG com busca na web:** agente de pesquisas e dossiê de concorrentes que devolvem as fontes consultadas junto com a resposta.
-- **Fine-tuning:** ajuste fino de modelos de linguagem, usado junto com RAG e engenharia de prompt conforme o caso.
-- **Multimodal:** transcrição de áudio e leitura de imagens e PDFs (extratos, faturas, contratos, prints de anúncios) com saída estruturada validada antes de gravar.
-- **Segurança de LLM:** dados pessoais pseudonimizados antes de ir ao modelo, defesa contra *prompt injection*, chaves e chamadas sempre no servidor, limites de uso e modelo reserva.
-- **Engenharia com IA:** Claude Code com subagents, revisores independentes, *hooks*, *skills* e **MCP** para conectar o modelo a ferramentas e dados reais.
+- **Agentes com *tool use*** em produção, que perguntam em vez de inventar.
+- **RAG** sobre base de conhecimento, dados reais e busca na web com fontes, e **fine-tuning** quando o caso pede.
+- **Seguros por padrão:** confirmação humana em ações sensíveis, dados pessoais protegidos e chaves só no servidor.
 
 ## 💼 Projetos em destaque
 
-> 🔒 Os repositórios são privados porque são código de empresa e de clientes. Mostro o código e a arquitetura em entrevista.
+> 🔒 Os repositórios são privados (código de empresa e de clientes). Mostro o código em entrevista.
 
-### 💬 BC Service: atendimento e disparo via WhatsApp integrados à Meta · `em produção`
-Produto construído do zero que substituiu uma ferramenta paga: dispara templates pela WhatsApp Cloud API a partir de uma **API REST**, recebe as respostas por webhook assinado e entrega tudo numa **inbox multiatendente em tempo real**, com transferência, encerramento com motivo, mídia em bucket S3 privado com URL assinada, painel de desempenho, controle de gastos com a Meta, 2FA e **app iOS nativo**. **1.825 testes automatizados, Brakeman zero e RuboCop limpo.**
-<br/>`Ruby on Rails 8` `Hotwire` `PostgreSQL 17` `Solid Queue/Cache/Cable` `Amazon S3` `Fly.io` `Hotwire Native (iOS)`
-
-### 🤖 Secretário Digital: assistente de IA no WhatsApp · `em produção`
-Entende texto, áudio, foto e PDF, cria demandas, lembretes e compromissos, faz briefing diário e cobranças, responde números desconhecidos com **RAG sobre uma base de conhecimento** e faz pesquisas na web com fontes. Pede um "sim" antes de qualquer ação em nome do dono ou que mexa em dinheiro, agenda ou pessoas. Faz parte da plataforma Gestão Baratão, que também traz uma IA que responde perguntas livres sobre os anúncios da Meta, Google e TikTok.
-<br/>`Claude (Anthropic)` `Groq Whisper` `Tool use` `RAG` `Node.js` `Netlify Functions` `Firebase`
-
-### 🗓️ Kayro: SaaS de secretária de IA · `em produção`
-Agente conversacional **multi-tenant**: recebe áudio ou texto, transcreve, interpreta com Claude (*tool use*) e cria reuniões, demandas e agendas com espelho no Google Agenda. Pergunta em vez de inventar quando falta informação e recusa horário já ocupado. O mesmo esquema Zod gera o JSON Schema da ferramenta e valida a chamada no executor.
-<br/>`Node.js` `TypeScript` `Fastify` `Zod` `BullMQ/Redis` `Supabase (Postgres com RLS)` `Fly.io`
-
-### 🏥 Med+ DP: Departamento Pessoal de um grupo médico · `em produção`
-Documentos de admissão e conformidade, assinatura eletrônica via ZapSign (envio, webhook e sincronização), BI de atrasos por setor e um **agente de IA** que consulta a base real para responder sobre pendências, mostra de quais bases veio cada resposta e só executa ações confirmadas na tela. CPF, telefone e e-mail nunca chegam ao provedor do modelo.
-<br/>`Next.js` `TypeScript` `Firebase` `Kimi (Moonshot AI)` `ZapSign` `Vercel`
-
-### 🛩️ FlightLogg: gestão de aeronaves civis, com app Android
-Frota, hangares, voos, combustível, manutenção com oficinas parceiras, agenda do piloto, rateio de viagem entre sócios, mapa de aeroportos, avisos por WhatsApp e cobranças. 2FA obrigatório para administradores e **mais de 1.500 testes automatizados**. App Android nativo em Kotlin com login Google.
-<br/>`Ruby on Rails 8.1` `Hotwire` `PostgreSQL` `Tailwind CSS` `Hotwire Native Android (Kotlin)` `Heroku`
-
-### 📚 Octo: app de estudos gamificado para universitários · `em desenvolvimento`
-App iOS e Android com **API REST própria**: o app só exibe e toda regra e segurança vivem no servidor. Firebase App Check, *rate limit* por IP e por usuário, cadastro com código de uso único, sessão cifrada no Keychain e exclusão de conta (LGPD). **Mais de 1.700 testes** entre API e app, com CI verde em todo PR.
-<br/>`React Native` `Expo` `TypeScript` `Fastify` `Google Cloud Run` `Firebase` `Docker`
-
-### 💰 Kayro Finanças: controle financeiro compartilhado · `em produção`
-Gastos, parcelas, cofres e investimentos para duas pessoas. O navegador nunca acessa o banco: tudo passa por rotas no servidor com sessão revogável, CSRF, validação com Zod e *rate limit*, e o dinheiro é sempre guardado em centavos inteiros. Funções em São Paulo (AWS sa-east-1).
-<br/>`Next.js 16` `React 19` `TypeScript` `Firebase` `Vercel Functions (AWS Lambda)` `Vitest`
-
-### ⛪ AD Novo Tempo: site e app web de igreja (extensão universitária)
-Três públicos (visitante, membro aprovado e liderança), inscrição em cultos e eventos com vagas, comunicados, busca na Bíblia e painel administrativo, com o banco acessado só pelo servidor.
-<br/>`Next.js 16` `React 19` `TypeScript` `Firestore` `Netlify`
-
-### 🕶️ Óculos 2V PRO: página de vendas com rastreamento no servidor
-Recebe o tráfego dos anúncios da Meta, registra cada clique e envia eventos pela **Conversions API** além do Pixel. O link de checkout nunca chega ao navegador.
-<br/>`Next.js 16` `Tailwind CSS 4` `Firestore` `Meta Conversions API`
-
-### 🗄️ Novo Tempo+: banco de dados (extensão universitária)
-Modelagem PostgreSQL com 15 tabelas na 3FN, auditoria automática por *triggers* em log imutável, papéis e permissões, exclusão do titular (LGPD) e backup com teste automático de restauração.
-<br/>`PostgreSQL` `PL/pgSQL`
+| Projeto | O que é | Stack |
+|---|---|---|
+| 💬 **BC Service** | Atendimento via WhatsApp com inbox em tempo real e 1.825 testes · *em produção* | Rails 8, PostgreSQL, S3 |
+| 🤖 **Secretário Digital** | Assistente de IA no WhatsApp com RAG · *em produção* | Claude, Groq Whisper, Node.js |
+| 🗓️ **Kayro** | SaaS de secretária de IA multi-tenant · *em produção* | Node.js, Fastify, Supabase |
+| 🏥 **Med+ DP** | Departamento Pessoal com agente de IA · *em produção* | Next.js, Firebase, Kimi |
+| 🛩️ **FlightLogg** | Gestão de aeronaves com app Android | Rails 8.1, Kotlin, PostgreSQL |
+| 📚 **Octo** | App de estudos com API própria | React Native, Fastify, Cloud Run |
+| 💰 **Kayro Finanças** | Controle financeiro a dois · *em produção* | Next.js, Firebase, Vercel |
+| ⛪ **AD Novo Tempo** | Site e app web de igreja (extensão) | Next.js, Firestore |
+| 🕶️ **Óculos 2V PRO** | Página de vendas com Conversions API | Next.js, Meta CAPI |
+| 🗄️ **Novo Tempo+** | Banco de dados com auditoria e LGPD (extensão) | PostgreSQL |
 
 <details>
-<summary><b>🏢 Outros sistemas que desenvolvi na Baratão Combustíveis</b></summary>
+<summary><b>🏢 Outros sistemas na Baratão Combustíveis</b></summary>
 <br/>
 
-| Sistema | O que faz | Stack |
-|---|---|---|
-| **Painel Financeiro** | Fluxo de caixa e conciliação de recebíveis; lê extratos de 7 bancos e 7 adquirentes pelo conteúdo do arquivo. Usado todo dia no fechamento de caixa. | Next.js 16, TypeScript, Firebase |
-| **Precificador** | Precificação e motor de comissão por praça e cidade, versionado e coberto por testes. | Next.js, Cloud Functions, Vitest |
-| **Dashboard de Débitos Veiculares** | Frontend que só exibe e backend que faz tudo, com login Google e Cloudflare Turnstile. | Next.js (2 apps), Firebase |
-| **Controle Baratão** | Redes e postos: etapas, volume, margem, prazos, ranking e alertas. | Next.js, Server Actions, Zod |
-| **Painel de Atendimento** | Tempo de resposta por atendente, auditoria de webhooks e ranking. | Next.js, Auth.js v5, Firebase Admin |
-| **CRM Comercial** | CRM para SDRs e Closers com prospecção automatizada via Google Maps e dados da ANP. | Netlify Functions (AWS Lambda), Firebase, Apify |
-| **CRM de Empresas Parceiras** | Kanban de reembolsos e débitos veiculares com envio de e-mail pelo servidor. | Firebase, Cloud Functions |
-| **Sites e blogs** | Site institucional, rede de 5 blogs com UTM por site e landing pages. | Astro, Keystatic, Netlify |
-| **Hub interno e Empréstimos** | Acesso único aos sistemas e controle das operações de crédito. | .NET, Blazor, MongoDB |
-| **Controle de Equipamentos** | Equipamentos cedidos a colaboradores. | Ruby on Rails 8 |
+Painel Financeiro · Precificador · Dashboard de Débitos Veiculares · Controle Baratão · Painel de Atendimento · CRM Comercial · CRM de Parceiras · Sites e blogs · Hub interno · Controle de Equipamentos
 
 </details>
 
-## 🔐 Segurança de aplicações
+## 🔐 Segurança e ☁️ Cloud
 
-- **Modelagem de ameaças** com inventário de controles: cada ameaça com seu controle e o teste que o prova.
-- **2FA TOTP implementado do zero** (RFC 6238), com segredo cifrado, códigos de recuperação e uso único garantido contra condição de corrida.
-- **Webhooks validados por HMAC-SHA256** sobre o corpo cru, em tempo constante, com idempotência e chaves de API guardadas só como digest.
-- **Isolamento multi-tenant provado por teste**: toda consulta escopada pela conta, com testes que usam duas contas para provar que nada vaza.
-- **Hardening**: CSP com nonce por requisição, CSRF, *rate limit*, cookies `httpOnly`/`SameSite` e Firestore *deny-all* com acesso só pelo servidor.
-- **Vulnerabilidades reais corrigidas** em produção: XSS armazenado e *open redirect*.
-- **LGPD**: dado pessoal, token e chave nunca vão para log; exclusão de conta do titular; segredos só no provedor.
-- **Verificação contínua**: Brakeman, bundler-audit, Dependabot, GitHub Actions fixadas por SHA, varredura de segredos no histórico e **testes de mutação** nos controles de segurança.
-
-## ☁️ Cloud e AWS
-
-- **Amazon S3 em produção** com `aws-sdk-s3`: bucket privado, mídia entregue só por **URL assinada de curta duração** depois de conferir o dono.
-- **Serverless em AWS Lambda** (via Vercel e Netlify Functions), com a região escolhida por medição de latência: de us-east-1 para **sa-east-1**.
-- **Incidente de produção diagnosticado e corrigido**: três causas encadeadas no boot do storage, na CSP e no redirect.
-- **Multi-cloud**: Fly.io, Google Cloud Run, Vercel, Netlify, Heroku e Docker, com deploy contínuo por GitHub Actions.
+- 🔐 Modelagem de ameaças, 2FA feito do zero, webhooks com HMAC, isolamento *multi-tenant* testado, CSP e LGPD.
+- ☁️ Amazon S3 com URL assinada, AWS Lambda em sa-east-1 e deploy contínuo em Fly.io, Cloud Run, Vercel e Netlify.
 
 ## 🎓 Formação
 
-- 🎓 **Tecnólogo em Análise e Desenvolvimento de Sistemas** · UniProcessus, Brasília (DF) · concluído em **dezembro de 2026**
-- 🎨 **Ensino Médio e Técnico em Design Gráfico** · Colégio Militar Tiradentes · concluído em 2023
-- 🤝 **Extensão universitária**: Novo Tempo+ (banco de dados) e AD Novo Tempo (site e app web)
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas** · UniProcessus · dezembro de 2026
+- **Ensino Médio e Técnico em Design Gráfico** · Colégio Militar Tiradentes · 2023
 
-## 📫 Vamos conversar?
+## 📫 Contato
 
 <div align="center">
-
-Estou **disponível para vagas remotas** como Desenvolvedor Full Stack, com foco em IA aplicada e segurança.
 
 <a href="https://www.linkedin.com/in/gustavo-ribeiro-dev"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:gudiamante595@gmail.com"><img src="https://img.shields.io/badge/E--mail-Falar%20comigo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
