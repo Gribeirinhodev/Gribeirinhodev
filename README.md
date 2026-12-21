@@ -11,7 +11,6 @@
 <a href="https://gribeirinhodev.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Ver%20o%20site-3461FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" /></a>
 <a href="https://www.linkedin.com/in/gustavo-ribeiro-dev"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:gudiamante595@gmail.com"><img src="https://img.shields.io/badge/E--mail-Falar%20comigo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-<img src="https://img.shields.io/badge/Dispon%C3%ADvel-100%25%20remoto-16A34A?style=for-the-badge" alt="Disponível para trabalho 100% remoto" />
 <img src="https://img.shields.io/badge/Bras%C3%ADlia-DF%20%C2%B7%20Brasil-1E3A8A?style=for-the-badge" alt="Brasília, DF, Brasil" />
 
 <br/><br/>
