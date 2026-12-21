@@ -37,9 +37,23 @@
 
 <div align="center">
 
-| 🏗️ **20+** | 🧪 **1.825** | 🛩️ **1.500+** | 📱 **1.700+** |
-|:---:|:---:|:---:|:---:|
-| sistemas em produção | testes no BC Service | testes no FlightLogg | testes no Octo |
+| 🏗️ **20+** | 🧪 **20.900+** | 📦 **18** |
+|:---:|:---:|:---:|
+| sistemas em produção | testes automatizados escritos por mim | projetos com testes |
+
+<br/>
+
+| Projeto | Testes | Projeto | Testes |
+|:---|---:|:---|---:|
+| 💬 BC Service | **6.800+** | 📈 Gestão Baratão | **360+** |
+| 🏥 Med+ DP | **2.900+** | 💻 Controle de Equipamentos | **310+** |
+| 🚗 Débitos Veiculares | **2.400+** | 🕶️ Óculos 2V PRO | **220+** |
+| ⛽ Precificador | **2.100+** | 🎧 Painel de Atendimento | **81** |
+| 📚 Octo (app e API) | **1.800+** | 📰 Revistas do Baratão | **61** |
+| 🛩️ FlightLogg (web e Android) | **1.500+** | 🤝 CRM de Parceiras | **37** |
+| 📊 CRM Comercial | **900+** | 🗺️ Controle Baratão | **18** |
+| 🗓️ Kayro | **550+** | 💰 Kayro Finanças | **18** |
+| ⛪ AD Novo Tempo | **480+** | 🏪 Credenciamento de lojas | **6** |
 
 </div>
 
@@ -186,7 +200,7 @@ flowchart TD
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| 💬 **[BC Service](https://gribeirinhodev.github.io/#bservice)** | Atendimento via WhatsApp com inbox em tempo real e 1.825 testes · *em produção* | Rails 8, PostgreSQL, S3 |
+| 💬 **[BC Service](https://gribeirinhodev.github.io/#bservice)** | Atendimento via WhatsApp com inbox em tempo real e 6.800+ testes · *em produção* | Rails 8, PostgreSQL, S3 |
 | 🤖 **Secretário Digital** | Assistente de IA no WhatsApp com RAG · *em produção* | Claude, Groq Whisper, Node.js |
 | 🗓️ **Kayro** | SaaS de secretária de IA multi-tenant · *em produção* | Node.js, Fastify, Supabase |
 | 🏥 **Med+ DP** | Departamento Pessoal com agente de IA · *em produção* | Next.js, Firebase, Kimi |
