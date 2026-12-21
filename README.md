@@ -27,7 +27,7 @@
 
 ## 🚀 Sobre mim
 
-- 🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas pela UniProcessus, formado em **dezembro de 2026**
+- 🎓 Formado em Análise e Desenvolvimento de Sistemas pela UniProcessus em **dezembro de 2026**
 - 💼 Full Stack na **Baratão Combustíveis**, com **20+ sistemas em produção**, do requisito ao deploy
 - 🤖 **Agentes de IA** com *tool use*, **RAG** e **fine-tuning**
 - 💬 Plataforma própria integrada à **WhatsApp Cloud API** que substituiu uma ferramenta paga
@@ -212,7 +212,7 @@ Painel Financeiro · Precificador · Dashboard de Débitos Veiculares · Control
 
 ## 🎓 Formação
 
-- **Tecnólogo em Análise e Desenvolvimento de Sistemas** · UniProcessus · dezembro de 2026
+- **Análise e Desenvolvimento de Sistemas** · UniProcessus · dezembro de 2026
 - **Ensino Médio e Técnico em Design Gráfico** · Colégio Militar Tiradentes · 2023
 
 ## 📫 Contato
