@@ -155,7 +155,7 @@
 ## 🤖 IA aplicada: como eu construo
 
 ```mermaid
-flowchart LR
+flowchart TD
     U["Mensagem<br/>texto, áudio, imagem ou PDF"] --> T["Leitura e transcrição<br/>Claude e Groq Whisper"]
     T --> R{"RAG"}
     R -->|"base de conhecimento"| K["Trechos mais relevantes"]
